@@ -1,0 +1,495 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Hamilton Dog Parks | Off-Leash Dog Parks, Dog-Friendly Patios &amp; Vets in Hamilton, ON</title>
+<meta name="keywords" content="Hamilton dog parks, off leash dog parks Hamilton, leash free dog park Hamilton Ontario, fenced dog park Hamilton, dog friendly patios Hamilton, dog friendly restaurants Hamilton, emergency vet Hamilton, 24 hour vet Hamilton, low cost spay neuter Hamilton, Hamilton SPCA, Hamilton Animal Services, Stoney Creek dog park, Ancaster dog park, Dundas dog park, Waterdown dog park, Burlington dog parks, Grimsby dog park, Beamsville dog park, Hamilton ward councillor, find my ward Hamilton, dog licence Hamilton, community cats Hamilton TNR">
+<link rel="canonical" href="https://hamiltondogparks.ca/">
+<meta name="robots" content="index, follow, max-image-preview:large">
+<meta name="geo.region" content="CA-ON"><meta name="geo.placename" content="Hamilton, Ontario">
+<meta property="og:url" content="https://hamiltondogparks.ca/">
+<meta property="og:image" content="https://hamiltondogparks.ca/og-image.png">
+<meta property="og:image:width" content="1200"><meta property="og:image:height" content="630">
+<meta property="og:locale" content="en_CA">
+<meta property="og:site_name" content="Hamilton Dog Parks">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Hamilton Dog Parks – a community guide for dog owners">
+<meta property="og:description" content="Leash-free parks, pet-friendly patios, vets, spay/neuter help and City Hall news for Hamilton, Burlington, Grimsby and area. Run by local volunteers.">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://hamiltondogparks.ca/og-image.png">
+<meta name="description" content="Find every off-leash and fenced dog park in Hamilton, Ontario by ward, plus dog-friendly patios, 24/7 emergency vets, low-cost spay and neuter, and dog parks in Burlington, Grimsby, Stoney Creek, Ancaster and Dundas.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Overpass:wght@400;600;800&display=swap">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/leaflet/1.9.4/leaflet.min.css">
+<link rel="stylesheet" href="styles.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebSite", "name": "Hamilton Dog Parks", "url": "https://hamiltondogparks.ca/", "description": "Community guide to leash-free dog parks, dog-friendly patios, vets, spay and neuter help and City Hall news in Hamilton, Burlington, Grimsby and area.", "inLanguage": "en-CA"}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "Organization", "name": "Hamilton Dog Parks", "url": "https://hamiltondogparks.ca/", "logo": "https://hamiltondogparks.ca/og-image.png", "description": "Volunteer-run community project for dog owners in Hamilton, Ontario.", "areaServed": ["Hamilton, ON", "Stoney Creek, ON", "Ancaster, ON", "Dundas, ON", "Waterdown, ON", "Burlington, ON", "Grimsby, ON", "Beamsville, ON"], "founder": {"@type": "Person", "name": "Vanessa Robinson", "sameAs": ["https://www.facebook.com/profile.php?id=61597186952819", "https://www.linkedin.com/in/vanessa-robinson-55449289/"]}}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Where are the off-leash dog parks in Hamilton, Ontario?", "acceptedAnswer": {"@type": "Answer", "text": "Hamilton has 9 open fenced dog parks and 4 unfenced free-running areas run by the City. Fenced: Hamilton SPCA Dog Park (upper) (245 Dartnall Road, Ward 6), Heritage Green (447 First Road West, Stoney Creek, Ward 9), Hill Street (13 Hill Street, Ward 1), Central Dog Park (168 Bay Street North, Ward 2), Borer's Falls (491 York Road at Valley Road, Dundas, Ward 13), Cathedral Park (707 King Street West, Ward 1), Globe Park (2199 Brampton Street (east of Woodward Ave), Ward 5), Rail Trail Dog Park (175 Ferguson Avenue South (off the Escarpment Rail Trail), Ward 2), Joe Sams Leisure Park (752 Centre Road, Waterdown, Ward 15). Unfenced: Hamilton SPCA Dog Park (lower) (245 Dartnall Road), Chegwin Park (27 Chegwin Street, Dundas), Corporal Nathan Cirillo Park (799 Golf Links Road (beside the movie theatre), Ancaster), Ward 2 Temporary Area (371 Wellington Street North). Birch Avenue Dog Park has been closed since June 2025 after soil testing."}}, {"@type": "Question", "name": "Are there fenced dog parks for small dogs in Hamilton?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. Borer's Falls Dog Park in Dundas (491 York Road) has a separate small dog area. Norton Community Park in Burlington and Steve McDonnell Leash-Free Dog Park in Grimsby also have small dog areas."}}, {"@type": "Question", "name": "What are the rules at Hamilton dog parks?", "acceptedAnswer": {"@type": "Answer", "text": "Dogs need a current rabies tag and City of Hamilton dog licence. Pick up after your dog, bring no more than two dogs per person, and leave dogs in heat, sick dogs or aggressive dogs at home. Glass, rawhide, dog toys, food and pinch, prong or spike collars are not allowed. Outside leash-free parks, dogs must be on a leash everywhere in Hamilton."}}, {"@type": "Question", "name": "Where are the leash-free dog parks in Burlington, Grimsby and Beamsville?", "acceptedAnswer": {"@type": "Answer", "text": "Burlington: Bayview Park (King Road) Leash-Free (1800 King Road, Burlington), Central Park Off-Leash Area (2299 New Street, Burlington), Colin Alton Parkette (3925 Leonardo Street, Burlington), Hidden Valley Park (1137 Hidden Valley Road, Burlington), Leighland Park (1200 Leighland Road, Burlington), Norton Community Park (3035 Tim Dobbie Drive, Burlington), Pathfinder Park (2270 Pathfinder Drive, Burlington), Roly Bird Park (2203 Industrial Street, Burlington). Grimsby: Steve McDonnell Leash-Free Dog Park (170 Lake Street, Grimsby), Southward Park Leash-Free Area (84 Mud Street West, Grimsby), Oakes Road Dog Run (Oakes Road North, Grimsby). Lincoln: Kinsmen Park Off-Leash Dog Park (3820 Frost Road, Beamsville)."}}, {"@type": "Question", "name": "Where is the 24-hour emergency vet in Hamilton?", "acceptedAnswer": {"@type": "Answer", "text": "Hamilton Region Emergency Veterinary Clinic, 50 Dundurn Street South, is open 24/7: 905-529-1004. Beattie Pet Hospital in Stoney Creek (131–135 Upper Centennial Parkway) is also open 24 hours: 289-639-5600. Nearby options include Burlington Veterinary Emergency & Referral Hospital (905-637-8111) and Mississauga Oakville Veterinary Emergency Hospital (905-829-9444)."}}, {"@type": "Question", "name": "Where can I get low-cost spay or neuter in Hamilton?", "acceptedAnswer": {"@type": "Answer", "text": "The Hamilton/Burlington SPCA (245 Dartnall Road, 905-574-7722) offers spay and neuter, with subsidized surgery for income-qualified owners. East Village Animal Hospital (1400 Upper James Street) offers low-cost care for low-income families. Community and barn cats can be fixed free through the SPCA's Trap-Neuter-Vaccinate-Return program for registered colony caregivers."}}, {"@type": "Question", "name": "What dog-friendly restaurants, cafés and patios are in Hamilton?", "acceptedAnswer": {"@type": "Answer", "text": "Dogs are welcome inside at Bring Your Dog Café & Pub and Munchies Coffee House & BARKery. Dog-friendly patios and beer gardens include West Town Bar & Grill, B-Side Social, The Pheasant Plucker, The Ship, The Mule, The Powerhouse, Bernie's Tavern, Coach & Lantern, Collective Arts Brewing, Grain & Grit Beer Co., Fairweather Brewing, Steel Town Cider. Each business sets its own rules, so call ahead."}}, {"@type": "Question", "name": "What do I do if I lose or find a dog in Hamilton?", "acceptedAnswer": {"@type": "Answer", "text": "Call Hamilton Animal Services right away at 905-574-3433. The shelter is at 247 Dartnall Road. Licensed dogs are easier to return home."}}, {"@type": "Question", "name": "Who is my Hamilton city councillor?", "acceptedAnswer": {"@type": "Answer", "text": "Hamilton's 2026–2030 council: Ward 1 (Chedoke-Cootes): Maureen Wilson; Ward 2 (Downtown): Cameron Kroetsch; Ward 3 (Hamilton Centre): Nrinder Nann; Ward 4 (East Hamilton): Jason Farr; Ward 5 (Redhill): Matt Francis; Ward 6 (East Mountain): Tom Jackson; Ward 7 (Central Mountain): Mark Daly; Ward 8 (West/Central Mountain): Dawn Danko; Ward 9 (Upper Stoney Creek): Jonathan Stathakos; Ward 10 (Lower Stoney Creek): Nicole Trombetta; Ward 11 (Glanbrook): Mark Tadeson; Ward 12 (Ancaster): Fred Bennink; Ward 13 (Dundas): Rick Kunc; Ward 14 (West Mountain): Mike Spadafora; Ward 15 (Flamborough East): Colleen Stewart. Mayor: Keanin Loomis. Use the Find my ward tool on this site with your street or postal code."}}, {"@type": "Question", "name": "How can I get a new dog park in my neighbourhood?", "acceptedAnswer": {"@type": "Answer", "text": "Suggest a spot on Hamilton Dog Parks, contact your ward councillor, or apply through the City of Hamilton Leash Free Parks Program (Dog.Parks@hamilton.ca). Fenced dog parks need a site of 2 to 5 acres and are cost-shared with the community."}}]}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "ItemList", "name": "Leash-free dog parks in Hamilton and area", "itemListElement": [{"@type": "ListItem", "position": 1, "item": {"@type": "Park", "name": "Hamilton SPCA Dog Park (upper)", "address": {"@type": "PostalAddress", "streetAddress": "245 Dartnall Road", "addressLocality": "Hamilton", "addressRegion": "ON", "addressCountry": "CA"}, "geo": {"@type": "GeoCoordinates", "latitude": 43.184, "longitude": -79.8352}}}, {"@type": "ListItem", "position": 2, "item": {"@type": "Park", "name": "Hamilton SPCA Dog Park (lower)", "address": {"@type": "PostalAddress", "streetAddress": "245 Dartnall Road", "addressLocality": "Hamilton", "addressRegion": "ON", "addressCountry": "CA"}, "geo": {"@type": "GeoCoordinates", "latitude": 43.1831, "longitude": -79.8337}}}, {"@type": "ListItem", "position": 3, "item": {"@type": "Park", "name": "Heritage Green", "address": {"@type": "PostalAddress", "streetAddress": "447 First Road West", "addressLocality": "Stoney Creek", "addressRegion": "ON", "addressCountry": "CA"}, "geo": {"@type": "GeoCoordinates", "latitude": 43.197, "longitude": -79.7776}}}, {"@type": "ListItem", "position": 4, "item": {"@type": "Park", "name": "Hill Street", "address": {"@type": "PostalAddress", "streetAddress": "13 Hill Street", "addressLocality": "Hamilton", "addressRegion": "ON", "addressCountry": "CA"}, "geo": {"@type": "GeoCoordinates", "latitude": 43.25624, "longitude": -79.88766}}}, {"@type": "ListItem", "position": 5, "item": {"@type": "Park", "name": "Central Dog Park", "address": {"@type": "PostalAddress", "streetAddress": "168 Bay Street North", "addressLocality": "Hamilton", "addressRegion": "ON", "addressCountry": "CA"}, "geo": {"@type": "GeoCoordinates", "latitude": 43.2635, "longitude": -79.8722}}}, {"@type": "ListItem", "position": 6, "item": {"@type": "Park", "name": "Borer's Falls", "address": {"@type": "PostalAddress", "streetAddress": "491 York Road at Valley Road", "addressLocality": "Dundas", "addressRegion": "ON", "addressCountry": "CA"}, "geo": {"@type": "GeoCoordinates", "latitude": 43.28965, "longitude": -79.927}}}, {"@type": "ListItem", "position": 7, "item": {"@type": "Park", "name": "Cathedral Park", "address": {"@type": "PostalAddress", "streetAddress": "707 King Street West", "addressLocality": "Hamilton", "addressRegion": "ON", "addressCountry": "CA"}, "geo": {"@type": "GeoCoordinates", "latitude": 43.26147, "longitude": -79.89137}}}, {"@type": "ListItem", "position": 8, "item": {"@type": "Park", "name": "Globe Park", "address": {"@type": "PostalAddress", "streetAddress": "2199 Brampton Street (east of Woodward Ave)", "addressLocality": "Hamilton", "addressRegion": "ON", "addressCountry": "CA"}, "geo": {"@type": "GeoCoordinates", "latitude": 43.25778, "longitude": -79.77055}}}, {"@type": "ListItem", "position": 9, "item": {"@type": "Park", "name": "Rail Trail Dog Park", "address": {"@type": "PostalAddress", "streetAddress": "175 Ferguson Avenue South (off the Escarpment Rail Trail)", "addressLocality": "Hamilton", "addressRegion": "ON", "addressCountry": "CA"}, "geo": {"@type": "GeoCoordinates", "latitude": 43.24896, "longitude": -79.86422}}}, {"@type": "ListItem", "position": 10, "item": {"@type": "Park", "name": "Joe Sams Leisure Park", "address": {"@type": "PostalAddress", "streetAddress": "752 Centre Road", "addressLocality": "Waterdown", "addressRegion": "ON", "addressCountry": "CA"}, "geo": {"@type": "GeoCoordinates", "latitude": 43.34706, "longitude": -79.91682}}}, {"@type": "ListItem", "position": 11, "item": {"@type": "Park", "name": "Chegwin Park", "address": {"@type": "PostalAddress", "streetAddress": "27 Chegwin Street", "addressLocality": "Dundas", "addressRegion": "ON", "addressCountry": "CA"}, "geo": {"@type": "GeoCoordinates", "latitude": 43.26332, "longitude": -79.95874}}}, {"@type": "ListItem", "position": 12, "item": {"@type": "Park", "name": "Corporal Nathan Cirillo Park", "address": {"@type": "PostalAddress", "streetAddress": "799 Golf Links Road (beside the movie theatre)", "addressLocality": "Ancaster", "addressRegion": "ON", "addressCountry": "CA"}, "geo": {"@type": "GeoCoordinates", "latitude": 43.2262, "longitude": -79.9505}}}, {"@type": "ListItem", "position": 13, "item": {"@type": "Park", "name": "Ward 2 Temporary Area", "address": {"@type": "PostalAddress", "streetAddress": "371 Wellington Street North", "addressLocality": "Hamilton", "addressRegion": "ON", "addressCountry": "CA"}, "geo": {"@type": "GeoCoordinates", "latitude": 43.26501, "longitude": -79.8554}}}, {"@type": "ListItem", "position": 14, "item": {"@type": "Park", "name": "Bayview Park (King Road) Leash-Free", "address": {"@type": "PostalAddress", "streetAddress": "1800 King Road", "addressLocality": "Burlington", "addressRegion": "ON", "addressCountry": "CA"}, "geo": {"@type": "GeoCoordinates", "latitude": 43.33082, "longitude": -79.84562}, "url": "https://burlington.ca/en/by-laws-and-animal-services/leash-free-dog-parks.aspx"}}, {"@type": "ListItem", "position": 15, "item": {"@type": "Park", "name": "Central Park Off-Leash Area", "address": {"@type": "PostalAddress", "streetAddress": "2299 New Street", "addressLocality": "Burlington", "addressRegion": "ON", "addressCountry": "CA"}, "geo": {"@type": "GeoCoordinates", "latitude": 43.3343, "longitude": -79.78997}, "url": "https://burlington.ca/en/by-laws-and-animal-services/leash-free-dog-parks.aspx"}}, {"@type": "ListItem", "position": 16, "item": {"@type": "Park", "name": "Colin Alton Parkette", "address": {"@type": "PostalAddress", "streetAddress": "3925 Leonardo Street", "addressLocality": "Burlington", "addressRegion": "ON", "addressCountry": "CA"}, "geo": {"@type": "GeoCoordinates", "latitude": 43.39288, "longitude": -79.82841}, "url": "https://burlington.ca/en/by-laws-and-animal-services/leash-free-dog-parks.aspx"}}, {"@type": "ListItem", "position": 17, "item": {"@type": "Park", "name": "Hidden Valley Park", "address": {"@type": "PostalAddress", "streetAddress": "1137 Hidden Valley Road", "addressLocality": "Burlington", "addressRegion": "ON", "addressCountry": "CA"}, "geo": {"@type": "GeoCoordinates", "latitude": 43.30492, "longitude": -79.86226}, "url": "https://burlington.ca/en/by-laws-and-animal-services/leash-free-dog-parks.aspx"}}, {"@type": "ListItem", "position": 18, "item": {"@type": "Park", "name": "Leighland Park", "address": {"@type": "PostalAddress", "streetAddress": "1200 Leighland Road", "addressLocality": "Burlington", "addressRegion": "ON", "addressCountry": "CA"}, "geo": {"@type": "GeoCoordinates", "latitude": 43.33367, "longitude": -79.82594}, "url": "https://burlington.ca/en/by-laws-and-animal-services/leash-free-dog-parks.aspx"}}, {"@type": "ListItem", "position": 19, "item": {"@type": "Park", "name": "Norton Community Park", "address": {"@type": "PostalAddress", "streetAddress": "3035 Tim Dobbie Drive", "addressLocality": "Burlington", "addressRegion": "ON", "addressCountry": "CA"}, "geo": {"@type": "GeoCoordinates", "latitude": 43.40058, "longitude": -79.81568}, "url": "https://burlington.ca/en/by-laws-and-animal-services/leash-free-dog-parks.aspx"}}, {"@type": "ListItem", "position": 20, "item": {"@type": "Park", "name": "Pathfinder Park", "address": {"@type": "PostalAddress", "streetAddress": "2270 Pathfinder Drive", "addressLocality": "Burlington", "addressRegion": "ON", "addressCountry": "CA"}, "geo": {"@type": "GeoCoordinates", "latitude": 43.40165, "longitude": -79.79953}, "url": "https://burlington.ca/en/by-laws-and-animal-services/leash-free-dog-parks.aspx"}}, {"@type": "ListItem", "position": 21, "item": {"@type": "Park", "name": "Roly Bird Park", "address": {"@type": "PostalAddress", "streetAddress": "2203 Industrial Street", "addressLocality": "Burlington", "addressRegion": "ON", "addressCountry": "CA"}, "geo": {"@type": "GeoCoordinates", "latitude": 43.34541, "longitude": -79.81859}, "url": "https://burlington.ca/en/by-laws-and-animal-services/leash-free-dog-parks.aspx"}}, {"@type": "ListItem", "position": 22, "item": {"@type": "Park", "name": "Steve McDonnell Leash-Free Dog Park", "address": {"@type": "PostalAddress", "streetAddress": "170 Lake Street", "addressLocality": "Grimsby", "addressRegion": "ON", "addressCountry": "CA"}, "geo": {"@type": "GeoCoordinates", "latitude": 43.1953, "longitude": -79.53654}, "url": "https://www.grimsby.ca/en/parks-recreation-culture/leash-free-dog-parks.aspx"}}, {"@type": "ListItem", "position": 23, "item": {"@type": "Park", "name": "Southward Park Leash-Free Area", "address": {"@type": "PostalAddress", "streetAddress": "84 Mud Street West", "addressLocality": "Grimsby", "addressRegion": "ON", "addressCountry": "CA"}, "geo": {"@type": "GeoCoordinates", "latitude": 43.14902, "longitude": -79.58495}, "url": "https://www.grimsby.ca/en/parks-recreation-culture/leash-free-dog-parks.aspx"}}, {"@type": "ListItem", "position": 24, "item": {"@type": "Park", "name": "Oakes Road Dog Run", "address": {"@type": "PostalAddress", "streetAddress": "Oakes Road North", "addressLocality": "Grimsby", "addressRegion": "ON", "addressCountry": "CA"}, "geo": {"@type": "GeoCoordinates", "latitude": 43.20742, "longitude": -79.61427}, "url": "https://www.grimsby.ca/en/parks-recreation-culture/leash-free-dog-parks.aspx"}}, {"@type": "ListItem", "position": 25, "item": {"@type": "Park", "name": "Kinsmen Park Off-Leash Dog Park", "address": {"@type": "PostalAddress", "streetAddress": "3820 Frost Road", "addressLocality": "Lincoln", "addressRegion": "ON", "addressCountry": "CA"}, "geo": {"@type": "GeoCoordinates", "latitude": 43.14616, "longitude": -79.47562}, "url": "https://www.lincoln.ca/parks-forestry-recreation-culture/parks-trees-trails/parks-playgrounds/leash-dog-park"}}]}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "ItemList", "name": "Veterinary clinics in Hamilton and area", "itemListElement": [{"@type": "ListItem", "position": 1, "item": {"@type": "VeterinaryCare", "name": "Hamilton Region Emergency Veterinary Clinic", "address": {"@type": "PostalAddress", "streetAddress": "50 Dundurn Street South", "addressLocality": "Hamilton", "addressRegion": "ON", "addressCountry": "CA"}, "geo": {"@type": "GeoCoordinates", "latitude": 43.26142, "longitude": -79.88974}, "url": "https://hamiltonevc.ca/", "telephone": "905-529-1004"}}, {"@type": "ListItem", "position": 2, "item": {"@type": "VeterinaryCare", "name": "Beattie Pet Hospital – Stoney Creek", "address": {"@type": "PostalAddress", "streetAddress": "131–135 Upper Centennial Parkway", "addressLocality": "Unit 3", "addressRegion": "ON", "addressCountry": "CA"}, "geo": {"@type": "GeoCoordinates", "latitude": 43.18163, "longitude": -79.77318}, "telephone": "289-639-5600"}}, {"@type": "ListItem", "position": 3, "item": {"@type": "VeterinaryCare", "name": "Burlington Veterinary Emergency & Referral Hospital", "address": {"@type": "PostalAddress", "streetAddress": "775 Woodview Road", "addressLocality": "Burlington", "addressRegion": "ON", "addressCountry": "CA"}, "geo": {"@type": "GeoCoordinates", "latitude": 43.35584, "longitude": -79.78396}, "url": "https://www.bverh.com/", "telephone": "905-637-8111"}}, {"@type": "ListItem", "position": 4, "item": {"@type": "VeterinaryCare", "name": "Mississauga Oakville Veterinary Emergency Hospital", "address": {"@type": "PostalAddress", "streetAddress": "2285 Bristol Circle", "addressLocality": "Oakville", "addressRegion": "ON", "addressCountry": "CA"}, "geo": {"@type": "GeoCoordinates", "latitude": 43.51611, "longitude": -79.67363}, "url": "https://vcacanada.com/movh", "telephone": "905-829-9444"}}, {"@type": "ListItem", "position": 5, "item": {"@type": "VeterinaryCare", "name": "Hamilton/Burlington SPCA Companion Animal Hospital", "address": {"@type": "PostalAddress", "streetAddress": "245 Dartnall Road", "addressLocality": "Hamilton", "addressRegion": "ON", "addressCountry": "CA"}, "geo": {"@type": "GeoCoordinates", "latitude": 43.18375, "longitude": -79.834}, "url": "https://hbspca.com/", "telephone": "905-574-7722"}}, {"@type": "ListItem", "position": 6, "item": {"@type": "VeterinaryCare", "name": "Blue Cross Animal Hospital", "address": {"@type": "PostalAddress", "streetAddress": "612 King Street West", "addressLocality": "Hamilton", "addressRegion": "ON", "addressCountry": "CA"}, "geo": {"@type": "GeoCoordinates", "latitude": 43.26209, "longitude": -79.88695}, "telephone": "905-522-6879"}}, {"@type": "ListItem", "position": 7, "item": {"@type": "VeterinaryCare", "name": "Downtown Animal Hospital", "address": {"@type": "PostalAddress", "streetAddress": "780 King Street East", "addressLocality": "Hamilton", "addressRegion": "ON", "addressCountry": "CA"}, "geo": {"@type": "GeoCoordinates", "latitude": 43.25134, "longitude": -79.84389}, "telephone": "905-521-9404"}}, {"@type": "ListItem", "position": 8, "item": {"@type": "VeterinaryCare", "name": "VCA Kingsway Animal Hospital", "address": {"@type": "PostalAddress", "streetAddress": "1770 King Street East", "addressLocality": "Hamilton", "addressRegion": "ON", "addressCountry": "CA"}, "geo": {"@type": "GeoCoordinates", "latitude": 43.23212, "longitude": -79.81221}, "url": "https://vcacanada.com/kingsway", "telephone": "905-547-1206"}}, {"@type": "ListItem", "position": 9, "item": {"@type": "VeterinaryCare", "name": "Mountain Animal Hospital", "address": {"@type": "PostalAddress", "streetAddress": "738 Upper James Street", "addressLocality": "Hamilton", "addressRegion": "ON", "addressCountry": "CA"}, "geo": {"@type": "GeoCoordinates", "latitude": 43.23034, "longitude": -79.88135}, "url": "https://www.mountainanimalhospital.ca/", "telephone": "905-385-5354"}}, {"@type": "ListItem", "position": 10, "item": {"@type": "VeterinaryCare", "name": "The Cat Clinic", "address": {"@type": "PostalAddress", "streetAddress": "391 Concession Street", "addressLocality": "Hamilton", "addressRegion": "ON", "addressCountry": "CA"}, "geo": {"@type": "GeoCoordinates", "latitude": 43.24278, "longitude": -79.85855}, "url": "https://www.thecatclinic.ca/", "telephone": "905-387-4151"}}, {"@type": "ListItem", "position": 11, "item": {"@type": "VeterinaryCare", "name": "Beattie Pet Hospital – East Hamilton", "address": {"@type": "PostalAddress", "streetAddress": "954 Concession Street", "addressLocality": "Hamilton", "addressRegion": "ON", "addressCountry": "CA"}, "geo": {"@type": "GeoCoordinates", "latitude": 43.23682, "longitude": -79.83547}, "telephone": "905-481-2033"}}, {"@type": "ListItem", "position": 12, "item": {"@type": "VeterinaryCare", "name": "East Mountain Animal Hospital", "address": {"@type": "PostalAddress", "streetAddress": "1175 Stone Church Road East", "addressLocality": "Hamilton", "addressRegion": "ON", "addressCountry": "CA"}, "geo": {"@type": "GeoCoordinates", "latitude": 43.19868, "longitude": -79.83775}, "telephone": "905-389-0707"}}, {"@type": "ListItem", "position": 13, "item": {"@type": "VeterinaryCare", "name": "East Village Animal Hospital", "address": {"@type": "PostalAddress", "streetAddress": "1400 Upper James Street", "addressLocality": "Hamilton", "addressRegion": "ON", "addressCountry": "CA"}, "geo": {"@type": "GeoCoordinates", "latitude": 43.20961, "longitude": -79.89109}, "url": "https://www.evah.ca/", "telephone": "905-318-4868"}}, {"@type": "ListItem", "position": 14, "item": {"@type": "VeterinaryCare", "name": "Animal Hospital of Stoney Creek", "address": {"@type": "PostalAddress", "streetAddress": "2804 King Street East", "addressLocality": "Hamilton", "addressRegion": "ON", "addressCountry": "CA"}, "geo": {"@type": "GeoCoordinates", "latitude": 43.21996, "longitude": -79.77257}, "telephone": "905-662-3033"}}, {"@type": "ListItem", "position": 15, "item": {"@type": "VeterinaryCare", "name": "Millen Road Animal Hospital", "address": {"@type": "PostalAddress", "streetAddress": "442 Millen Road", "addressLocality": "Unit 11", "addressRegion": "ON", "addressCountry": "CA"}, "geo": {"@type": "GeoCoordinates", "latitude": 43.23513, "longitude": -79.71471}, "url": "http://www.millenroadanimalhospital.com", "telephone": "905-664-5536"}}, {"@type": "ListItem", "position": 16, "item": {"@type": "VeterinaryCare", "name": "Spencer Creek Animal Hospital", "address": {"@type": "PostalAddress", "streetAddress": "45 Cootes Drive", "addressLocality": "Dundas", "addressRegion": "ON", "addressCountry": "CA"}, "geo": {"@type": "GeoCoordinates", "latitude": 43.26556, "longitude": -79.94575}, "telephone": "905-627-5510"}}, {"@type": "ListItem", "position": 17, "item": {"@type": "VeterinaryCare", "name": "Governors Road Animal Hospital", "address": {"@type": "PostalAddress", "streetAddress": "2 Castlewood Boulevard", "addressLocality": "Dundas", "addressRegion": "ON", "addressCountry": "CA"}, "geo": {"@type": "GeoCoordinates", "latitude": 43.25867, "longitude": -79.97949}, "telephone": "289-238-8666"}}, {"@type": "ListItem", "position": 18, "item": {"@type": "VeterinaryCare", "name": "Dundas Animal Hospital", "address": {"@type": "PostalAddress", "streetAddress": "King Street West", "addressLocality": "Dundas", "addressRegion": "ON", "addressCountry": "CA"}, "geo": {"@type": "GeoCoordinates", "latitude": 43.26685, "longitude": -79.95846}, "url": "https://dundasanimalhospital.ca/"}}, {"@type": "ListItem", "position": 19, "item": {"@type": "VeterinaryCare", "name": "Copetown Animal Hospital", "address": {"@type": "PostalAddress", "streetAddress": "Highway 52", "addressLocality": "Copetown", "addressRegion": "ON", "addressCountry": "CA"}, "geo": {"@type": "GeoCoordinates", "latitude": 43.255, "longitude": -80.06094}, "url": "https://www.copetownvet.com/"}}, {"@type": "ListItem", "position": 20, "item": {"@type": "VeterinaryCare", "name": "Clappison Animal Hospital", "address": {"@type": "PostalAddress", "streetAddress": "780 Highway 6 North", "addressLocality": "Hamilton", "addressRegion": "ON", "addressCountry": "CA"}, "geo": {"@type": "GeoCoordinates", "latitude": 43.33131, "longitude": -79.94379}, "url": "https://www.clappisonvet.com/", "telephone": "905-689-8005"}}, {"@type": "ListItem", "position": 21, "item": {"@type": "VeterinaryCare", "name": "Bruce Trail Veterinary Hospital", "address": {"@type": "PostalAddress", "streetAddress": "Waterdown", "addressLocality": "Hamilton", "addressRegion": "ON", "addressCountry": "CA"}, "geo": {"@type": "GeoCoordinates", "latitude": 43.31724, "longitude": -79.90865}, "url": "http://www.brucetrailvet.com/", "telephone": "905-689-2000"}}, {"@type": "ListItem", "position": 22, "item": {"@type": "VeterinaryCare", "name": "Village Centre Animal Hospital", "address": {"@type": "PostalAddress", "streetAddress": "2668 Binbrook Road", "addressLocality": "Binbrook", "addressRegion": "ON", "addressCountry": "CA"}, "geo": {"@type": "GeoCoordinates", "latitude": 43.1209, "longitude": -79.80424}, "url": "https://villagecentreanimalhospital.com/", "telephone": "905-692-8387"}}, {"@type": "ListItem", "position": 23, "item": {"@type": "VeterinaryCare", "name": "Binbrook Animal Hospital", "address": {"@type": "PostalAddress", "streetAddress": "3087 Highway 56", "addressLocality": "Binbrook", "addressRegion": "ON", "addressCountry": "CA"}, "geo": {"@type": "GeoCoordinates", "latitude": 43.11859, "longitude": -79.80532}}}, {"@type": "ListItem", "position": 24, "item": {"@type": "VeterinaryCare", "name": "Grimsby Animal Hospital", "address": {"@type": "PostalAddress", "streetAddress": "272 Main Street East", "addressLocality": "Grimsby", "addressRegion": "ON", "addressCountry": "CA"}, "geo": {"@type": "GeoCoordinates", "latitude": 43.1847, "longitude": -79.52558}, "url": "https://grimsbyanimalhospital.com/", "telephone": "905-945-8631"}}, {"@type": "ListItem", "position": 25, "item": {"@type": "VeterinaryCare", "name": "Livingston Animal Hospital", "address": {"@type": "PostalAddress", "streetAddress": "42 St Andrews Avenue", "addressLocality": "Grimsby", "addressRegion": "ON", "addressCountry": "CA"}, "geo": {"@type": "GeoCoordinates", "latitude": 43.19753, "longitude": -79.56775}, "telephone": "905-309-9600"}}]}</script>
+</head>
+<body>
+
+<nav class="soc-float" aria-label="Follow Hamilton Dog Parks">
+  <a class="soc-ico" data-social="facebook" target="_blank" rel="noopener" href="#" title="Hamilton Dog Parks on Facebook" hidden><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="11.6" fill="#fff"/><path fill="#0866FF" d="M9.101 23.691v-7.98H6.627v-3.667h2.474v-1.58c0-4.085 1.848-5.978 5.858-5.978.401 0 .955.042 1.468.103a8.68 8.68 0 0 1 1.141.195v3.325a8.623 8.623 0 0 0-.653-.036 26.805 26.805 0 0 0-.733-.009c-.707 0-1.259.096-1.675.309a1.686 1.686 0 0 0-.679.622c-.258.42-.374.995-.374 1.752v1.297h3.919l-.386 2.103-.287 1.564h-3.246v8.245C19.396 23.238 24 18.179 24 12.044c0-6.627-5.373-12-12-12s-12 5.373-12 12c0 5.628 3.874 10.35 9.101 11.647Z"/></svg><span>Facebook</span></a>
+  <a class="soc-ico" data-social="linkedin" target="_blank" rel="noopener" href="#" title="Vanessa Robinson on LinkedIn" hidden><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="1" y="1" width="22" height="22" rx="2" fill="#fff"/><path fill="#0A66C2" d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.71 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433c-1.144 0-2.063-.926-2.063-2.065 0-1.138.92-2.063 2.063-2.063 1.14 0 2.064.925 2.064 2.063 0 1.139-.925 2.065-2.064 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z"/></svg><span>LinkedIn</span></a>
+  <a class="soc-ico" data-social="instagram" target="_blank" rel="noopener" href="#" title="Hamilton Dog Parks on Instagram" hidden><svg viewBox="0 0 24 24" aria-hidden="true"><defs><radialGradient id="igA" cx="0.3" cy="1.07" r="1.3"><stop offset="0" stop-color="#FFDD55"/><stop offset=".1" stop-color="#FFDD55"/><stop offset=".5" stop-color="#FF543E"/><stop offset="1" stop-color="#C837AB"/></radialGradient><radialGradient id="igAb" cx="-0.17" cy="0.07" r="0.6"><stop offset="0" stop-color="#3771C8"/><stop offset="1" stop-color="#6600FF" stop-opacity="0"/></radialGradient></defs><rect width="24" height="24" rx="6" fill="url(#igA)"/><rect width="24" height="24" rx="6" fill="url(#igAb)"/><rect x="5" y="5" width="14" height="14" rx="4.2" fill="none" stroke="#fff" stroke-width="1.9"/><circle cx="12" cy="12" r="3.4" fill="none" stroke="#fff" stroke-width="1.9"/><circle cx="16.3" cy="7.7" r="1.05" fill="#fff"/></svg><span>Instagram</span></a>
+  <span class="soc-ico soon" data-social-soon="instagram" title="Instagram coming soon" tabindex="0"><svg viewBox="0 0 24 24" aria-hidden="true"><defs><radialGradient id="igB" cx="0.3" cy="1.07" r="1.3"><stop offset="0" stop-color="#FFDD55"/><stop offset=".1" stop-color="#FFDD55"/><stop offset=".5" stop-color="#FF543E"/><stop offset="1" stop-color="#C837AB"/></radialGradient><radialGradient id="igBb" cx="-0.17" cy="0.07" r="0.6"><stop offset="0" stop-color="#3771C8"/><stop offset="1" stop-color="#6600FF" stop-opacity="0"/></radialGradient></defs><rect width="24" height="24" rx="6" fill="url(#igB)"/><rect width="24" height="24" rx="6" fill="url(#igBb)"/><rect x="5" y="5" width="14" height="14" rx="4.2" fill="none" stroke="#fff" stroke-width="1.9"/><circle cx="12" cy="12" r="3.4" fill="none" stroke="#fff" stroke-width="1.9"/><circle cx="16.3" cy="7.7" r="1.05" fill="#fff"/></svg><em>Soon</em><span>Instagram</span></span>
+</nav>
+<header class="top">
+  <a class="brand" href="#home" aria-label="Hamilton Dog Parks home">
+    <svg viewBox="0 0 32 32" width="30" height="30" aria-hidden="true"><circle cx="16" cy="16" r="15" fill="var(--sign)"/><g fill="var(--green)"><ellipse cx="16" cy="20" rx="6" ry="5"/><circle cx="9" cy="13" r="2.6"/><circle cx="13.5" cy="9.5" r="2.6"/><circle cx="18.5" cy="9.5" r="2.6"/><circle cx="23" cy="13" r="2.6"/></g></svg>
+    <span>Hamilton Dog Parks</span>
+  </a>
+  <nav class="nav" aria-label="Sections">
+    <a href="#parks"><span class="hide-sm">Park </span>Map</a>
+    <div class="dd">
+      <button type="button" class="dd-btn" aria-expanded="false" aria-controls="dd1">City Info<svg class="car" viewBox="0 0 12 12" width="12" height="12" aria-hidden="true"><path d="M2 4l4 4 4-4" fill="none" stroke="currentColor" stroke-width="2"/></svg></button>
+      <div class="dd-menu" id="dd1">
+        <a href="#wards">Your councillor</a>
+        <a href="#initiatives">City initiatives</a>
+        <a href="#news">City Hall news</a>
+      </div>
+    </div>
+    <div class="dd">
+      <button type="button" class="dd-btn" aria-expanded="false" aria-controls="dd2">Animal Care<svg class="car" viewBox="0 0 12 12" width="12" height="12" aria-hidden="true"><path d="M2 4l4 4 4-4" fill="none" stroke="currentColor" stroke-width="2"/></svg></button>
+      <div class="dd-menu" id="dd2">
+        <a href="#vets">Vets</a>
+        <a href="#licence">Dog licences</a>
+        <a href="#spay">Spay &amp; neuter</a>
+      </div>
+    </div>
+    <div class="dd">
+      <button type="button" class="dd-btn" aria-expanded="false" aria-controls="dd3">More<svg class="car" viewBox="0 0 12 12" width="12" height="12" aria-hidden="true"><path d="M2 4l4 4 4-4" fill="none" stroke="currentColor" stroke-width="2"/></svg></button>
+      <div class="dd-menu" id="dd3">
+        <a href="#places">Pet-friendly places</a>
+        <a href="#gallery">Gallery</a>
+        <a href="#community">Newsletter</a>
+        <a href="#faq">FAQ</a>
+        <a href="#about">About &amp; contact</a>
+        <a href="#give">Give</a>
+      </div>
+    </div>
+    <a href="#emergency" class="em">Emergency</a>
+  </nav>
+</header>
+<a class="ticker" id="ticker" href="#news" aria-live="polite">
+  <span class="flash">News flash</span>
+  <span class="tick-text" id="tickText">Latest from City Council on dogs and animals</span>
+</a>
+
+<main>
+<section id="home" class="hero band">
+  <img class="hero-cover" src="photos/hero-cover.jpg" width="1745" height="530" fetchpriority="high" alt="Hamilton Dog Parks &amp; Local Information: a smiling man on a park bench between two dogs, surrounded by autumn trees">
+  <div class="hero-text">
+    <h1>Where can my dog go in Hamilton and area?</h1>
+    <p class="lede">Leash-free parks, pet-friendly patios, vets and emergency numbers for Hamilton, Stoney Creek, Ancaster, Dundas, Waterdown, Burlington, Grimsby and Beamsville, all on one page.</p>
+    <div class="quick">
+      <a class="btn primary" href="#parks" data-guide="1">Help me find a spot</a>
+      <a class="btn" href="#emergency">Emergency numbers</a>
+    </div>
+    <p class="community-badge">A community project, run by local volunteers. <a href="#about">Meet us</a></p>
+    <p class="stats"><b id="statFenced">–</b> open fenced parks · <b id="statOpen">–</b> unfenced running areas · <b>4</b> communities</p>
+  </div>
+</section>
+
+<section id="parks" class="band">
+  <div class="head">
+    <h2>Map of dog parks &amp; dog-friendly places in Hamilton</h2>
+    <p>Leash-free parks, pet-friendly cafés, patios and trails, and where to get help, all on one map. Dogs must stay on leash outside the leash-free parks. Tap any pin for a Google map and directions.</p>
+  </div>
+  <button type="button" class="btn guide-open" id="guideOpen">Not sure where to start? Show me step by step</button>
+  <div id="guide" class="guide" role="region" aria-label="Step-by-step guide" aria-live="polite" hidden></div>
+  <div class="filters" role="group" aria-label="Filter parks">
+    <label class="sel"><span>Parks in ward</span>
+      <select id="wardFilter"><option value="all">All wards</option></select>
+    </label>
+    <div class="chips" id="typeChips">
+      <button type="button" class="chip on" data-type="all">All</button>
+      <button type="button" class="chip" data-type="fenced">Fenced</button>
+      <button type="button" class="chip" data-type="unfenced">Unfenced running area</button>
+    </div>
+  </div>
+  <div class="areas" id="areaJump" role="group" aria-label="Jump to an area"></div>
+  <div class="legend" id="legend" role="group" aria-label="Show on map"></div>
+  <div class="map-wrap">
+    <div class="map-box">
+      <div id="map" aria-label="Map of leash-free parks, pet-friendly places and help"></div>
+      <p id="mapNote" class="map-note" hidden>Street details couldn't load here, so you're seeing a simple outline of Hamilton. Pins and Google directions still work.</p>
+    </div>
+    <div class="side"><p id="listHead" class="list-head" aria-live="polite"></p><ul id="parkList" class="park-list"></ul></div>
+  </div>
+  <div id="gpanel" class="gpanel" hidden>
+    <div class="ghead">
+      <div><b id="gTitle"></b><div id="gSub" class="meta"></div></div>
+      <div class="acts"><a id="gDir" class="btn primary" target="_blank" rel="noopener" href="#">Get directions</a><a id="gOpen" class="btn" target="_blank" rel="noopener" href="#">Open in Google Maps</a></div>
+    </div>
+    <iframe id="gFrame" title="Google map of the selected spot" loading="lazy" referrerpolicy="no-referrer-when-downgrade" allowfullscreen></iframe>
+    <p class="fine gcap">Google map not showing? Use <b>Open in Google Maps</b> above.</p>
+  </div>
+  <p class="fine">Park addresses come from the City's Leash-Free Dog Parks map. Before you go, check <a href="https://www.hamilton.ca/alert/dog-park-and-free-running-area-closures">current closures</a> or use the <a href="https://experience.arcgis.com/experience/c2a6655a58fd455996b622e856a38c8b/">City's interactive map</a>.</p>
+  <details class="rules">
+    <summary>Park rules at a glance</summary>
+    <ul>
+      <li>Dogs need a current rabies tag and City dog licence tag.</li>
+      <li>Pick up after your dog. One person may bring no more than two dogs.</li>
+      <li>No dogs in heat, sick dogs or aggressive dogs.</li>
+      <li>No glass, rawhide chews, dog toys, food, or pinch/prong/spike collars.</li>
+      <li>Owners are responsible under Ontario's Dog Owners' Liability Act.</li>
+    </ul>
+  </details>
+</section>
+
+<section id="places" class="band alt">
+  <div class="head">
+    <h2>Dog-friendly patios, cafés &amp; trails</h2>
+    <p>Patios, cafés and trails that have welcomed dogs. In Ontario, each restaurant decides whether to allow dogs on its patio, so call ahead.</p>
+  </div>
+  <div class="chips" id="placeChips"></div>
+  <ul id="placeList" class="cards"></ul>
+  <p class="fine">Know a spot that belongs here? <a href="#suggest">Tell us</a>.</p>
+</section>
+
+<section id="vets" class="band">
+  <div class="head">
+    <h2>Vets &amp; 24-hour emergency vets near you</h2>
+    <p>Emergency clinics first, then lower-cost options and clinics by area. Every listing links to the clinic's website and its Google reviews. Call to confirm hours and whether they're taking new patients.</p>
+  </div>
+  <div class="chips" id="vetChips"></div>
+  <ul id="vetList" class="cards"></ul>
+  <div class="tally" id="vetTally">
+    <b>Is this vets list helpful?</b>
+    <div class="tally-btns"><button type="button" class="btn" data-vote="Yes">Yes, helpful</button><button type="button" class="btn" data-vote="Not really">Not really</button></div>
+    <label class="tally-more" hidden>What's missing? (optional)<textarea rows="2" id="tallyText" placeholder="A clinic we should add, wrong hours…"></textarea><button type="button" class="btn primary" id="tallySend">Send</button></label>
+    <p class="out" id="tallyOut" aria-live="polite"></p>
+  </div>
+</section>
+
+<section id="spay" class="band alt">
+  <div class="head">
+    <h2>Low-cost spay &amp; neuter</h2>
+    <p>Fixing your pet prevents unplanned litters, cuts the risk of some cancers and reduces roaming. Here's where to get it done affordably, and how to help community cats.</p>
+  </div>
+  <div class="spay-grid">
+    <article class="spay-card">
+      <span class="kind">Cats &amp; dogs · Hamilton &amp; Burlington</span>
+      <h3>Hamilton/Burlington SPCA</h3>
+      <p>Cat owners can book a spay or neuter directly. Dog surgeries are for income-qualified owners only. You attend a Pet Health Outreach Clinic first, and dogs must weigh 35 kg or less.</p>
+      <p class="fine">Listed cat prices: spay $325, neuter $175. The subsidized program is for pets 4 months to 6 years old and in good health. Outreach Clinic visits cost $25.</p>
+      <div class="acts"><a class="btn primary" href="https://hbspca.com/companion-animal-hospital/spay-neuter" target="_blank" rel="noopener">Book or check eligibility</a><a class="btn" href="tel:9055747722">905-574-7722</a></div>
+    </article>
+    <article class="spay-card">
+      <span class="kind">Cats &amp; dogs · low income</span>
+      <h3>East Village Animal Hospital</h3>
+      <p>Low-cost spay/neuter, vaccines and microchips for low-income families and people on social assistance. Bring proof of assistance or your Notice of Assessment.</p>
+      <p class="fine">1400 Upper James Street. Open Tuesday to Friday, 10 am to 5 pm.</p>
+      <div class="acts"><a class="btn primary" href="https://www.evah.ca/" target="_blank" rel="noopener">Prices &amp; eligibility</a><a class="btn" href="tel:9053184868">905-318-4868</a></div>
+    </article>
+    <article class="spay-card">
+      <span class="kind">Community &amp; barn cats · free</span>
+      <h3>Trap-Neuter-Vaccinate-Return (TNVR)</h3>
+      <p>Care for outdoor cats with no owner? Register as a colony caregiver with the SPCA. They cover the surgery, lend traps for free and give one winter shelter per property. The program covers Hamilton and Burlington, including Ancaster, Dundas, Flamborough and Waterdown.</p>
+      <p class="fine">Feeding outdoor cats in Hamilton is only allowed for registered caregivers.</p>
+      <div class="acts"><a class="btn primary" href="https://hbspca.com/community-programs/operation-catsnip" target="_blank" rel="noopener">Register as a caregiver</a><a class="btn" href="tel:9055747722">905-574-7722 ext. 133</a></div>
+    </article>
+    <article class="spay-card">
+      <span class="kind">Grimsby, Beamsville &amp; Niagara</span>
+      <h3>Humane Society of Greater Niagara</h3>
+      <p>Spay/neuter clinic at 160 Fourth Avenue, St. Catharines, run with the Ontario SPCA. Call for current fees and eligibility.</p>
+      <div class="acts"><a class="btn primary" href="https://www.hsgn.ca/" target="_blank" rel="noopener">Visit website</a><a class="btn" href="https://www.google.com/maps/dir/?api=1&amp;destination=160%20Fourth%20Avenue%2C%20St.%20Catharines%2C%20ON" target="_blank" rel="noopener">Directions</a></div>
+    </article>
+  </div>
+  <p class="fine">Prices and rules change, so confirm with the clinic before booking. Want to help? <a href="#give">Our fundraiser</a> supports spay and neuter for local cat colonies.</p>
+</section>
+
+<section id="licence" class="band">
+  <div class="head">
+    <h2>Dog licences in Hamilton: where and how</h2>
+    <p>Every dog in Hamilton needs a City licence, and it pays for itself if your dog ever gets lost.</p>
+  </div>
+  <div class="lic-grid">
+    <article class="lic">
+      <h3>Who needs one</h3>
+      <ul>
+        <li>Every dog, licensed <b>before 3 months old</b></li>
+        <li>Renew <b>every year</b>, and keep the tag on the collar</li>
+        <li>Unlicensed dogs can bring a fine of <b>$75 to $10,000</b></li>
+        <li>Service animals with proof of training are licensed <b>free</b></li>
+      </ul>
+    </article>
+    <article class="lic">
+      <h3>2026 fees</h3>
+      <table class="fees">
+        <tr><td>Spayed or neutered dog</td><td>$29</td></tr>
+        <tr><td>Puppy under 6 months</td><td>$29</td></tr>
+        <tr><td>Not spayed or neutered</td><td>$65</td></tr>
+        <tr><td>Replacement tag</td><td>$5</td></tr>
+        <tr><td>Potentially dangerous or dangerous dog</td><td>$410</td></tr>
+      </table>
+      <p class="fine">There are no late fees in 2026. Senior and disability rates were removed. Prices can change.</p>
+    </article>
+    <article class="lic">
+      <h3>Where to buy or renew</h3>
+      <ul>
+        <li><b>In person:</b> Hamilton Animal Services, 247 Dartnall Road. Mon–Fri 8:30 am–4:30 pm, Sat–Sun 10 am–2 pm.</li>
+        <li><b>In person:</b> any <a href="https://www.hamilton.ca/city-council/contact-us/municipal-service-centres" target="_blank" rel="noopener">Municipal Service Centre</a>: City Hall (71 Main St W), Ancaster, Dundas, Flamborough, Glanbrook or Stoney Creek</li>
+        <li><b>By phone:</b> <a href="tel:9055743433">905-574-3433</a> (Mon–Fri 8:30 am–4:30 pm)</li>
+        <li><b>By mail or fax</b> (905-546-4044): use the <a href="https://www.hamilton.ca/sites/default/files/2026-01/animals-pets-animal-licence-application-jan2026.pdf" target="_blank" rel="noopener">licence application form</a></li>
+      </ul>
+      <div class="acts"><a class="btn primary" href="https://www.hamilton.ca/home-neighbourhood/animals-pets/dogs/dog-licence" target="_blank" rel="noopener">City licence page</a><a class="btn" href="https://www.google.com/maps/dir/?api=1&amp;destination=247%20Dartnall%20Road%2C%20Hamilton%2C%20ON" target="_blank" rel="noopener">Directions</a></div>
+    </article>
+    <article class="lic">
+      <h3>Why it's worth it</h3>
+      <ul>
+        <li>A <b>free ride home</b> once a year if your dog is found roaming</li>
+        <li>Skip impound and boarding fees, and less stress for your dog</li>
+        <li>Staff can reach you fast in an emergency</li>
+        <li>$1 from every licence goes to the <b>Leash Free Parks</b> fund</li>
+        <li>New or renewed licences come with <b>$20 to spend at Ren's Pets</b>, per the City's application form</li>
+      </ul>
+    </article>
+  </div>
+  <p class="fine">Live in Burlington, Grimsby or Lincoln? Each town has its own licence. Check <a href="https://www.burlington.ca/" target="_blank" rel="noopener">burlington.ca</a>, <a href="https://www.grimsby.ca/" target="_blank" rel="noopener">grimsby.ca</a> or <a href="https://www.lincoln.ca/" target="_blank" rel="noopener">lincoln.ca</a>. Details from the City of Hamilton, last updated June 24, 2026.</p>
+</section>
+
+<section id="news" class="band alt">
+  <div class="head">
+    <h2>What's new at City Hall</h2>
+    <p>Council decisions, park closures and animal services news that affect Hamilton dog owners and their animals. <span id="newsAuto" class="auto-note"></span></p>
+  </div>
+  <ul id="newsList" class="news"></ul>
+  <p class="fine">Follow council yourself on the <a href="https://www.hamilton.ca/city-council/council-committee/council-committee-meetings">City's meetings and agendas page</a>.</p>
+</section>
+
+<section id="initiatives" class="band">
+  <div class="head">
+    <h2>City initiatives: what's changing for dogs</h2>
+    <p>Policies, pilots and projects at the City of Hamilton, with where each one stands and how to have your say.</p>
+  </div>
+  <div id="initList" class="init-list"></div>
+  <div class="say">
+    <b>How to have your say</b>
+    <ul>
+      <li><a href="#wards">Contact your ward councillor</a>. They vote on these decisions.</li>
+      <li>Speak at a committee meeting (up to 5 minutes, in person or online), or send written comments to the City Clerk at <a href="mailto:clerk@hamilton.ca">clerk@hamilton.ca</a> before the agenda deadline.</li>
+      <li>Watch for public consultations on <a href="https://engage.hamilton.ca/" target="_blank" rel="noopener">Engage Hamilton</a>.</li>
+      <li><a href="#community">Get our monthly update</a> so you don't miss a deadline.</li>
+    </ul>
+  </div>
+</section>
+
+<section id="wards" class="band alt">
+  <div class="head">
+    <h2>Contact your ward councillor</h2>
+    <p>Want a new dog park, more bins or better lighting? Your councillor is the person to ask. Councillors for the 2026–2030 term are listed below.</p>
+  </div>
+  <form id="wardFind" class="finder" role="search">
+    <label for="wfIn">Find my ward</label>
+    <p class="fine" style="margin:0">Just type your street or postal code. A house number isn't needed.</p>
+    <div class="finder-row">
+      <input id="wfIn" placeholder="Street name or postal code, e.g. Upper James St or L8P 4Y5" autocomplete="off">
+      <button class="btn primary" type="submit">Find</button>
+      <button class="btn" type="button" id="wfGeo">Use my location</button>
+    </div>
+    <p id="wfOut" class="out" aria-live="polite"></p>
+    <p class="fine">Your address goes only to OpenStreetMap's free address search. This site doesn't keep it.</p>
+  </form>
+  <label class="sel wide"><span>Or choose your ward</span>
+    <select id="wardPick"></select>
+  </label>
+  <div id="wardCard" class="ward-card" aria-live="polite"></div>
+  <p class="fine">Not sure of your ward? See the <a href="https://www.hamilton.ca/city-council/council-committee/city-council-members">City's council page</a>. Mayor <span id="mayorName"></span>: <a id="mayorTel" href="#"></a>.</p>
+  <p class="fine">Live outside Hamilton? Contact your council through <a href="https://www.burlington.ca/" target="_blank" rel="noopener">Burlington</a>, <a href="https://www.grimsby.ca/" target="_blank" rel="noopener">Grimsby</a> or <a href="https://www.lincoln.ca/" target="_blank" rel="noopener">Lincoln</a>.</p>
+</section>
+
+<section id="suggest" class="band">
+  <div class="head">
+    <h2>Where should the next dog park go?</h2>
+    <p>Some wards don't have a single leash-free park. Tell us where one would help, and we'll pass the ideas on to councillors.</p>
+  </div>
+  <div class="two">
+    <form id="suggestForm" class="form" novalidate>
+      <label>Your ward<select id="sWard" required></select></label>
+      <label>Park or area you'd suggest<input id="sPlace" required placeholder="e.g. a park name or nearest intersection"></label>
+      <label>Why there?<textarea id="sWhy" rows="4" placeholder="How many dogs nearby, distance to the closest park, space available…"></textarea></label>
+      <label>Your email, if you'd like a reply (optional)<input id="sEmail" type="email" autocomplete="email"></label>
+      <button class="btn primary" type="submit">Send suggestion</button>
+      <p id="sOut" class="out" aria-live="polite"></p>
+    </form>
+    <div class="aside">
+      <h3>Wards with no City leash-free park yet</h3>
+      <p id="gapWards" class="gap"></p>
+      <h3>What the City looks for</h3>
+      <ul>
+        <li>Fenced dog park: a site of 2 to 5 acres, away from high-density housing and environmentally sensitive land.</li>
+        <li>Free running area: at least 1 acre, with time or seasonal limits.</li>
+        <li>New dog parks are cost-shared, so a community group raises part of the funding.</li>
+      </ul>
+      <p>Ready to apply? Read the <a href="https://Hamilton.ca/home-neighbourhood/animals-pets/dogs/dog-parks-and-free-running-areas">Leash Free Parks Policy and application forms</a>, or email <a href="mailto:Dog.Parks@hamilton.ca">Dog.Parks@hamilton.ca</a>.</p>
+    </div>
+  </div>
+</section>
+
+<section id="emergency" class="band urgent">
+  <div class="head">
+    <h2>In an emergency</h2>
+    <p>Tap a number to call.</p>
+  </div>
+  <ul id="emList" class="em-list"></ul>
+</section>
+
+<section id="gallery" class="band alt">
+  <div class="head">
+    <h2>Community gallery</h2>
+    <p>Local dogs, park days and the community cat colonies our volunteers help. Send in your photos, or post them on our Facebook page.</p>
+  </div>
+  <div class="gal-bar">
+    <div class="chips" id="galChips"></div>
+    <div class="gal-acts">
+      <a id="galSubmit" class="btn primary" href="#about" data-topic="Share a photo">Share your photo</a>
+      <a id="galFb" class="btn fb-btn" target="_blank" rel="noopener" href="#" hidden>Post on our Facebook page</a>
+    </div>
+  </div>
+  <div id="galGrid" class="gal-grid"></div>
+  <p class="fine">Only share photos you took, and ask before including other people, especially children. <b>To protect community cats, we never show where a colony is.</b> Please don't include street signs, house numbers or landmarks in colony photos.</p>
+  <dialog id="galView" class="gal-view"><button type="button" class="x" id="galClose" aria-label="Close">×</button><img id="galImg" alt=""><p id="galCap"></p></dialog>
+</section>
+
+<section id="community" class="band">
+  <div class="two">
+    <div>
+      <h2>Get the monthly dog news</h2>
+      <p>One email a month: new parks, closures, council decisions, events and local pet-friendly spots. No spam, and you can unsubscribe any time.</p>
+      <form id="newsForm" class="form" novalidate>
+        <label>Email address<input id="nEmail" type="email" autocomplete="email" required placeholder="you@example.com"></label>
+        <label>Your area (optional)<select id="nArea"><option value="">Choose…</option><option>Hamilton – lower city</option><option>Hamilton Mountain</option><option>Stoney Creek</option><option>Ancaster</option><option>Dundas</option><option>Waterdown / Flamborough</option><option>Glanbrook / Binbrook</option><option>Burlington</option><option>Grimsby</option><option>Lincoln / Beamsville</option><option>Other</option></select></label>
+        <label class="check"><input type="checkbox" id="nConsent" required> Yes, send me the Hamilton Dog Parks monthly newsletter. I can unsubscribe at any time.</label>
+        <button class="btn primary" type="submit">Sign me up</button>
+        <p id="nOut" class="out" aria-live="polite"></p>
+      </form>
+      <div id="fbWrap" class="fb" hidden>
+        <a id="fbLink" class="btn fb-btn" target="_blank" rel="noopener" href="#"><svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><path fill="currentColor" d="M13.5 22v-8h2.7l.4-3.2h-3.1V8.8c0-.9.3-1.6 1.6-1.6h1.7V4.4c-.3 0-1.3-.1-2.5-.1-2.4 0-4.1 1.5-4.1 4.2v2.3H7.5V14h2.7v8z"/></svg>Follow us on Facebook</a>
+      </div>
+    </div>
+    <div class="follow">
+      <h2>Follow along</h2>
+      <p>See new photos, park news and events, and join the conversation with local dog owners.</p>
+      <a id="fbFollow" class="btn fb-btn big" target="_blank" rel="noopener" href="#" hidden><svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true"><path fill="currentColor" d="M13.5 22v-8h2.7l.4-3.2h-3.1V8.8c0-.9.3-1.6 1.6-1.6h1.7V4.4c-.3 0-1.3-.1-2.5-.1-2.4 0-4.1 1.5-4.1 4.2v2.3H7.5V14h2.7v8z"/></svg>Hamilton Dog Parks on Facebook</a>
+      <p id="fbSoon" class="fine">Our Facebook page is coming soon.</p>
+      <a class="btn ig-btn big" data-social="instagram" target="_blank" rel="noopener" href="#" hidden><svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><path fill="currentColor" d="M12 7.2a4.8 4.8 0 1 0 0 9.6 4.8 4.8 0 0 0 0-9.6zm0 7.9a3.1 3.1 0 1 1 0-6.2 3.1 3.1 0 0 1 0 6.2zM17.1 5.8a1.1 1.1 0 1 0 0 2.2 1.1 1.1 0 0 0 0-2.2zM12 2.2c-2.7 0-3 0-4 .1-1 0-1.8.2-2.4.5-.7.3-1.2.6-1.8 1.2-.6.6-.9 1.1-1.2 1.8-.3.6-.5 1.4-.5 2.4-.1 1-.1 1.3-.1 4s0 3 .1 4c0 1 .2 1.8.5 2.4.3.7.6 1.2 1.2 1.8.6.6 1.1.9 1.8 1.2.6.3 1.4.5 2.4.5 1 .1 1.3.1 4 .1s3 0 4-.1c1 0 1.8-.2 2.4-.5.7-.3 1.2-.6 1.8-1.2.6-.6.9-1.1 1.2-1.8.3-.6.5-1.4.5-2.4.1-1 .1-1.3.1-4s0-3-.1-4c0-1-.2-1.8-.5-2.4-.3-.7-.6-1.2-1.2-1.8-.6-.6-1.1-.9-1.8-1.2-.6-.3-1.4-.5-2.4-.5-1-.1-1.3-.1-4-.1zm0 1.8c2.6 0 2.9 0 4 .1.9 0 1.5.2 1.8.3.5.2.8.4 1.1.7.3.3.6.7.7 1.1.1.3.3.9.3 1.8.1 1 .1 1.3.1 4s0 2.9-.1 4c0 .9-.2 1.5-.3 1.8-.2.5-.4.8-.7 1.1-.3.3-.7.6-1.1.7-.3.1-.9.3-1.8.3-1 .1-1.3.1-4 .1s-2.9 0-4-.1c-.9 0-1.5-.2-1.8-.3-.5-.2-.8-.4-1.1-.7-.3-.3-.6-.7-.7-1.1-.1-.3-.3-.9-.3-1.8-.1-1-.1-1.3-.1-4s0-2.9.1-4c0-.9.2-1.5.3-1.8.2-.5.4-.8.7-1.1.3-.3.7-.6 1.1-.7.3-.1.9-.3 1.8-.3 1-.1 1.3-.1 4-.1z"/></svg>Hamilton Dog Parks on Instagram</a>
+      <p data-social-soon="instagram" class="fine">Instagram is coming soon.</p>
+      <div id="fbEmbed" class="fb-embed"></div>
+    </div>
+  </div>
+  </div>
+</section>
+
+<section id="give" class="band">
+  <div class="give">
+    <div>
+      <h2>Help Hamilton's community cats</h2>
+      <p id="giveGoal"></p>
+      <p>Spaying and neutering colony cats stops the cycle of kittens born outside and keeps colonies smaller and healthier. Money raised here pays for spay and neuter for local cat colonies, working with registered caregivers in the Hamilton/Burlington SPCA's Trap-Neuter-Vaccinate-Return program.</p>
+      <a id="giveBtn" class="btn primary" href="#give">Donate</a>
+      <p id="giveNote" class="fine"></p>
+    </div>
+    <svg viewBox="0 0 200 160" class="cat" aria-hidden="true"><ellipse cx="100" cy="150" rx="60" ry="6" fill="#000" opacity=".12"/><path d="M60 148 Q52 90 80 76 L72 40 L94 62 Q100 60 106 62 L128 40 L120 76 Q148 90 140 148Z" fill="var(--dog)"/><path d="M140 140 Q176 130 166 96" stroke="var(--dog)" stroke-width="10" fill="none" stroke-linecap="round"/><circle cx="88" cy="88" r="4" fill="var(--sign)"/><circle cx="112" cy="88" r="4" fill="var(--sign)"/></svg>
+  </div>
+</section>
+</main>
+
+<section id="faq" class="band">
+  <div class="head">
+    <h2>Dog owner FAQ: Hamilton, Burlington &amp; Grimsby</h2>
+    <p>Quick answers to the questions local dog owners ask most.</p>
+  </div>
+  <div class="faq">
+    <details class="faq-item"><summary>Where are the off-leash dog parks in Hamilton, Ontario?</summary><p>Hamilton has 9 open fenced dog parks and 4 unfenced free-running areas run by the City. Fenced: Hamilton SPCA Dog Park (upper) (245 Dartnall Road, Ward 6), Heritage Green (447 First Road West, Stoney Creek, Ward 9), Hill Street (13 Hill Street, Ward 1), Central Dog Park (168 Bay Street North, Ward 2), Borer&#x27;s Falls (491 York Road at Valley Road, Dundas, Ward 13), Cathedral Park (707 King Street West, Ward 1), Globe Park (2199 Brampton Street (east of Woodward Ave), Ward 5), Rail Trail Dog Park (175 Ferguson Avenue South (off the Escarpment Rail Trail), Ward 2), Joe Sams Leisure Park (752 Centre Road, Waterdown, Ward 15). Unfenced: Hamilton SPCA Dog Park (lower) (245 Dartnall Road), Chegwin Park (27 Chegwin Street, Dundas), Corporal Nathan Cirillo Park (799 Golf Links Road (beside the movie theatre), Ancaster), Ward 2 Temporary Area (371 Wellington Street North). Birch Avenue Dog Park has been closed since June 2025 after soil testing.</p></details>
+    <details class="faq-item"><summary>Are there fenced dog parks for small dogs in Hamilton?</summary><p>Yes. Borer&#x27;s Falls Dog Park in Dundas (491 York Road) has a separate small dog area. Norton Community Park in Burlington and Steve McDonnell Leash-Free Dog Park in Grimsby also have small dog areas.</p></details>
+    <details class="faq-item"><summary>What are the rules at Hamilton dog parks?</summary><p>Dogs need a current rabies tag and City of Hamilton dog licence. Pick up after your dog, bring no more than two dogs per person, and leave dogs in heat, sick dogs or aggressive dogs at home. Glass, rawhide, dog toys, food and pinch, prong or spike collars are not allowed. Outside leash-free parks, dogs must be on a leash everywhere in Hamilton.</p></details>
+    <details class="faq-item"><summary>Where are the leash-free dog parks in Burlington, Grimsby and Beamsville?</summary><p>Burlington: Bayview Park (King Road) Leash-Free (1800 King Road, Burlington), Central Park Off-Leash Area (2299 New Street, Burlington), Colin Alton Parkette (3925 Leonardo Street, Burlington), Hidden Valley Park (1137 Hidden Valley Road, Burlington), Leighland Park (1200 Leighland Road, Burlington), Norton Community Park (3035 Tim Dobbie Drive, Burlington), Pathfinder Park (2270 Pathfinder Drive, Burlington), Roly Bird Park (2203 Industrial Street, Burlington). Grimsby: Steve McDonnell Leash-Free Dog Park (170 Lake Street, Grimsby), Southward Park Leash-Free Area (84 Mud Street West, Grimsby), Oakes Road Dog Run (Oakes Road North, Grimsby). Lincoln: Kinsmen Park Off-Leash Dog Park (3820 Frost Road, Beamsville).</p></details>
+    <details class="faq-item"><summary>Where is the 24-hour emergency vet in Hamilton?</summary><p>Hamilton Region Emergency Veterinary Clinic, 50 Dundurn Street South, is open 24/7: 905-529-1004. Beattie Pet Hospital in Stoney Creek (131–135 Upper Centennial Parkway) is also open 24 hours: 289-639-5600. Nearby options include Burlington Veterinary Emergency &amp; Referral Hospital (905-637-8111) and Mississauga Oakville Veterinary Emergency Hospital (905-829-9444).</p></details>
+    <details class="faq-item"><summary>Where can I get low-cost spay or neuter in Hamilton?</summary><p>The Hamilton/Burlington SPCA (245 Dartnall Road, 905-574-7722) offers spay and neuter, with subsidized surgery for income-qualified owners. East Village Animal Hospital (1400 Upper James Street) offers low-cost care for low-income families. Community and barn cats can be fixed free through the SPCA&#x27;s Trap-Neuter-Vaccinate-Return program for registered colony caregivers.</p></details>
+    <details class="faq-item"><summary>What dog-friendly restaurants, cafés and patios are in Hamilton?</summary><p>Dogs are welcome inside at Bring Your Dog Café &amp; Pub and Munchies Coffee House &amp; BARKery. Dog-friendly patios and beer gardens include West Town Bar &amp; Grill, B-Side Social, The Pheasant Plucker, The Ship, The Mule, The Powerhouse, Bernie&#x27;s Tavern, Coach &amp; Lantern, Collective Arts Brewing, Grain &amp; Grit Beer Co., Fairweather Brewing, Steel Town Cider. Each business sets its own rules, so call ahead.</p></details>
+    <details class="faq-item"><summary>What do I do if I lose or find a dog in Hamilton?</summary><p>Call Hamilton Animal Services right away at 905-574-3433. The shelter is at 247 Dartnall Road. Licensed dogs are easier to return home.</p></details>
+    <details class="faq-item"><summary>Who is my Hamilton city councillor?</summary><p>Hamilton&#x27;s 2026–2030 council: Ward 1 (Chedoke-Cootes): Maureen Wilson; Ward 2 (Downtown): Cameron Kroetsch; Ward 3 (Hamilton Centre): Nrinder Nann; Ward 4 (East Hamilton): Jason Farr; Ward 5 (Redhill): Matt Francis; Ward 6 (East Mountain): Tom Jackson; Ward 7 (Central Mountain): Mark Daly; Ward 8 (West/Central Mountain): Dawn Danko; Ward 9 (Upper Stoney Creek): Jonathan Stathakos; Ward 10 (Lower Stoney Creek): Nicole Trombetta; Ward 11 (Glanbrook): Mark Tadeson; Ward 12 (Ancaster): Fred Bennink; Ward 13 (Dundas): Rick Kunc; Ward 14 (West Mountain): Mike Spadafora; Ward 15 (Flamborough East): Colleen Stewart. Mayor: Keanin Loomis. Use the Find my ward tool on this site with your street or postal code.</p></details>
+    <details class="faq-item"><summary>How can I get a new dog park in my neighbourhood?</summary><p>Suggest a spot on Hamilton Dog Parks, contact your ward councillor, or apply through the City of Hamilton Leash Free Parks Program (Dog.Parks@hamilton.ca). Fenced dog parks need a site of 2 to 5 acres and are cost-shared with the community.</p></details>
+  </div>
+    <details class="directory"><summary>Full directory (text version)</summary>
+      <h3>Fenced dog parks in Hamilton</h3><ul><li><b>Hamilton SPCA Dog Park (upper)</b>, 245 Dartnall Road, Hamilton</li><li><b>Heritage Green</b>, 447 First Road West, Stoney Creek</li><li><b>Hill Street</b>, 13 Hill Street, Hamilton</li><li><b>Central Dog Park</b>, 168 Bay Street North, Hamilton</li><li><b>Borer&#x27;s Falls</b>, 491 York Road at Valley Road, Dundas</li><li><b>Cathedral Park</b>, 707 King Street West, Hamilton</li><li><b>Globe Park</b>, 2199 Brampton Street (east of Woodward Ave), Hamilton</li><li><b>Rail Trail Dog Park</b>, 175 Ferguson Avenue South (off the Escarpment Rail Trail), Hamilton</li><li><b>Joe Sams Leisure Park</b>, 752 Centre Road, Waterdown</li></ul>
+      <h3>Unfenced free-running areas in Hamilton</h3><ul><li><b>Hamilton SPCA Dog Park (lower)</b>, 245 Dartnall Road, Hamilton</li><li><b>Chegwin Park</b>, 27 Chegwin Street, Dundas</li><li><b>Corporal Nathan Cirillo Park</b>, 799 Golf Links Road (beside the movie theatre), Ancaster</li><li><b>Ward 2 Temporary Area</b>, 371 Wellington Street North, Hamilton</li></ul>
+      <h3>Leash-free dog parks in Burlington</h3><ul><li><b>Bayview Park (King Road) Leash-Free</b>, 1800 King Road, Burlington</li><li><b>Central Park Off-Leash Area</b>, 2299 New Street, Burlington</li><li><b>Colin Alton Parkette</b>, 3925 Leonardo Street, Burlington</li><li><b>Hidden Valley Park</b>, 1137 Hidden Valley Road, Burlington</li><li><b>Leighland Park</b>, 1200 Leighland Road, Burlington</li><li><b>Norton Community Park</b>, 3035 Tim Dobbie Drive, Burlington</li><li><b>Pathfinder Park</b>, 2270 Pathfinder Drive, Burlington</li><li><b>Roly Bird Park</b>, 2203 Industrial Street, Burlington</li></ul><h3>Leash-free dog parks in Grimsby</h3><ul><li><b>Steve McDonnell Leash-Free Dog Park</b>, 170 Lake Street, Grimsby</li><li><b>Southward Park Leash-Free Area</b>, 84 Mud Street West, Grimsby</li><li><b>Oakes Road Dog Run</b>, Oakes Road North, Grimsby</li></ul><h3>Leash-free dog parks in Lincoln</h3><ul><li><b>Kinsmen Park Off-Leash Dog Park</b>, 3820 Frost Road, Beamsville</li></ul>
+      <h3>Dog-friendly cafés, patios, breweries and trails</h3><ul><li><b>Bring Your Dog Café &amp; Pub</b>, 9 Richwill Road, Hamilton</li><li><b>Munchies Coffee House &amp; BARKery</b>, 1000 Upper Gage Avenue, Unit 4, Hamilton</li><li><b>Café Oranje</b>, 312 King Street East, Hamilton</li><li><b>Redchurch Café</b>, 68 King Street East, Hamilton</li><li><b>West Town Bar &amp; Grill</b>, 214 Locke Street South, Hamilton</li><li><b>B-Side Social</b>, 17 Augusta Street, Hamilton</li><li><b>The Pheasant Plucker</b>, 20 Augusta Street, Hamilton</li><li><b>The Ship</b>, 23 Augusta Street, Hamilton</li><li><b>The Mule</b>, 41 King William Street, Hamilton</li><li><b>The Powerhouse</b>, 1850 Barton Street East, Hamilton</li><li><b>Bernie&#x27;s Tavern</b>, 1103 Cannon Street East, Hamilton</li><li><b>Coach &amp; Lantern</b>, 384 Wilson Street East, Ancaster</li><li><b>Collective Arts Brewing</b>, 207 Burlington Street East</li><li><b>Grain &amp; Grit Beer Co.</b>, 11 Ewen Road, Hamilton</li><li><b>Fairweather Brewing</b>, 5 Ofield Road, Unit 1, Dundas</li><li><b>Steel Town Cider</b>, 150 Chatham Street, Unit 14, Hamilton</li><li><b>Dundas Valley Conservation Area</b>, 650 Governors Road, Dundas</li><li><b>Bayfront Park</b>, 200 Harbour Front Drive, Hamilton</li><li><b>Eramosa Karst Conservation Area</b>, Upper Mount Albion Road, Stoney Creek</li><li><b>William Connell Park</b>, 330 Golf Links Road, Hamilton</li><li><b>Boston Pizza Grimsby</b>, 1 Industrial Drive, Grimsby</li></ul>
+      <h3>Vets and emergency vets</h3><ul><li><b>Hamilton Region Emergency Veterinary Clinic</b>, 50 Dundurn Street South, Hamilton, 905-529-1004</li><li><b>Beattie Pet Hospital – Stoney Creek</b>, 131–135 Upper Centennial Parkway, Unit 3, Hamilton, 289-639-5600</li><li><b>Burlington Veterinary Emergency &amp; Referral Hospital</b>, 775 Woodview Road, Burlington, 905-637-8111</li><li><b>Mississauga Oakville Veterinary Emergency Hospital</b>, 2285 Bristol Circle, Oakville, 905-829-9444</li><li><b>Hamilton/Burlington SPCA Companion Animal Hospital</b>, 245 Dartnall Road, Hamilton, 905-574-7722</li><li><b>Blue Cross Animal Hospital</b>, 612 King Street West, Hamilton, 905-522-6879</li><li><b>Downtown Animal Hospital</b>, 780 King Street East, Hamilton, 905-521-9404</li><li><b>VCA Kingsway Animal Hospital</b>, 1770 King Street East, Hamilton, 905-547-1206</li><li><b>Mountain Animal Hospital</b>, 738 Upper James Street, Hamilton, 905-385-5354</li><li><b>The Cat Clinic</b>, 391 Concession Street, Hamilton, 905-387-4151</li><li><b>Beattie Pet Hospital – East Hamilton</b>, 954 Concession Street, Hamilton, 905-481-2033</li><li><b>East Mountain Animal Hospital</b>, 1175 Stone Church Road East, Hamilton, 905-389-0707</li><li><b>East Village Animal Hospital</b>, 1400 Upper James Street, Hamilton, 905-318-4868</li><li><b>Animal Hospital of Stoney Creek</b>, 2804 King Street East, Hamilton, 905-662-3033</li><li><b>Millen Road Animal Hospital</b>, 442 Millen Road, Unit 11, Hamilton, 905-664-5536</li><li><b>Spencer Creek Animal Hospital</b>, 45 Cootes Drive, Dundas, 905-627-5510</li><li><b>Governors Road Animal Hospital</b>, 2 Castlewood Boulevard, Unit 4, Dundas, 289-238-8666</li><li><b>Dundas Animal Hospital</b>, King Street West, Dundas</li><li><b>Copetown Animal Hospital</b>, Highway 52, Copetown</li><li><b>Clappison Animal Hospital</b>, 780 Highway 6 North, Hamilton, 905-689-8005</li><li><b>Bruce Trail Veterinary Hospital</b>, Waterdown, 905-689-2000</li><li><b>Village Centre Animal Hospital</b>, 2668 Binbrook Road, Binbrook, 905-692-8387</li><li><b>Binbrook Animal Hospital</b>, 3087 Highway 56, Binbrook</li><li><b>Grimsby Animal Hospital</b>, 272 Main Street East, Grimsby, 905-945-8631</li><li><b>Livingston Animal Hospital</b>, 42 St Andrews Avenue, Grimsby, 905-309-9600</li></ul>
+    </details>
+</section>
+
+<section id="about" class="band alt">
+  <div class="about">
+    <div class="founder">
+      <div class="avatar" id="fPhoto"></div>
+      <div>
+        <h2>A community effort</h2>
+        <p class="fname"><b id="fName"></b><span id="fRole"></span></p>
+        <p><a id="fLinked" class="btn li-btn" target="_blank" rel="noopener" href="#" hidden><svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><path fill="currentColor" d="M4.98 3.5a2.5 2.5 0 1 1 0 5 2.5 2.5 0 0 1 0-5zM3 9h4v12H3zm7 0h3.8v1.7h.1c.5-1 1.8-2 3.8-2 4 0 4.8 2.6 4.8 6V21h-4v-5.6c0-1.3 0-3-1.9-3s-2.2 1.5-2.2 3V21h-4z"/></svg>Connect on LinkedIn</a> <a class="btn fb-btn" data-social="facebook" target="_blank" rel="noopener" href="#" hidden><svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><path fill="currentColor" d="M13.5 22v-8h2.7l.4-3.2h-3.1V8.8c0-.9.3-1.6 1.6-1.6h1.7V4.4c-.3 0-1.3-.1-2.5-.1-2.4 0-4.1 1.5-4.1 4.2v2.3H7.5V14h2.7v8z"/></svg>Follow on Facebook</a> <a class="btn ig-btn" data-social="instagram" target="_blank" rel="noopener" href="#" hidden><svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><path fill="currentColor" d="M12 7.2a4.8 4.8 0 1 0 0 9.6 4.8 4.8 0 0 0 0-9.6zm0 7.9a3.1 3.1 0 1 1 0-6.2 3.1 3.1 0 0 1 0 6.2zM17.1 5.8a1.1 1.1 0 1 0 0 2.2 1.1 1.1 0 0 0 0-2.2zM12 2.2c-2.7 0-3 0-4 .1-1 0-1.8.2-2.4.5-.7.3-1.2.6-1.8 1.2-.6.6-.9 1.1-1.2 1.8-.3.6-.5 1.4-.5 2.4-.1 1-.1 1.3-.1 4s0 3 .1 4c0 1 .2 1.8.5 2.4.3.7.6 1.2 1.2 1.8.6.6 1.1.9 1.8 1.2.6.3 1.4.5 2.4.5 1 .1 1.3.1 4 .1s3 0 4-.1c1 0 1.8-.2 2.4-.5.7-.3 1.2-.6 1.8-1.2.6-.6.9-1.1 1.2-1.8.3-.6.5-1.4.5-2.4.1-1 .1-1.3.1-4s0-3-.1-4c0-1-.2-1.8-.5-2.4-.3-.7-.6-1.2-1.2-1.8-.6-.6-1.1-.9-1.8-1.2-.6-.3-1.4-.5-2.4-.5-1-.1-1.3-.1-4-.1zm0 1.8c2.6 0 2.9 0 4 .1.9 0 1.5.2 1.8.3.5.2.8.4 1.1.7.3.3.6.7.7 1.1.1.3.3.9.3 1.8.1 1 .1 1.3.1 4s0 2.9-.1 4c0 .9-.2 1.5-.3 1.8-.2.5-.4.8-.7 1.1-.3.3-.7.6-1.1.7-.3.1-.9.3-1.8.3-1 .1-1.3.1-4 .1s-2.9 0-4-.1c-.9 0-1.5-.2-1.8-.3-.5-.2-.8-.4-1.1-.7-.3-.3-.6-.7-.7-1.1-.1-.3-.3-.9-.3-1.8-.1-1-.1-1.3-.1-4s0-2.9.1-4c0-.9.2-1.5.3-1.8.2-.5.4-.8.7-1.1.3-.3.7-.6 1.1-.7.3-.1.9-.3 1.8-.3 1-.1 1.3-.1 4-.1z"/></svg>Instagram</a></p>
+        <p id="fBio"></p>
+        <div id="petsWrap" class="pets-wrap" hidden><b>My crew</b><div id="pets" class="pets"></div></div>
+        <p>Hamilton Dog Parks isn't run by the City or any business. It's neighbours helping neighbours. You can help:</p>
+        <ul class="helps">
+          <li>Tell us about a dog-friendly spot, closure or change</li>
+          <li>Share the site with your local Facebook group or neighbourhood</li>
+          <li>Volunteer as a park ambassador for your ward or town</li>
+          <li>Support the <a href="#give">community cat fundraiser</a></li>
+        </ul>
+        <div class="share" id="shareBar">
+          <b>Share this site:</b>
+          <button type="button" class="btn" id="shareNative" hidden>Share…</button>
+          <a class="btn" id="shareFb" target="_blank" rel="noopener" href="#">Facebook</a>
+          <a class="btn" id="shareMail" href="#">Email a friend</a>
+          <button type="button" class="btn" id="shareCopy">Copy link</button>
+          <span id="shareOut" class="out" aria-live="polite"></span>
+        </div>
+      </div>
+    </div>
+    <form id="contactForm" class="form contact" novalidate>
+      <h2>Questions, concerns or ideas?</h2>
+      <p>Send us a message and a volunteer will get back to you, usually within a few days. For emergencies, use the <a href="#emergency">emergency numbers</a>.</p>
+      <label>What's it about?<select id="cTopic" required>
+        <option value="">Choose…</option><option>Question</option><option>Concern or problem at a park</option><option>Correction to the site</option>
+        <option>Add a dog-friendly business</option><option>Share a photo</option><option>Volunteer</option><option>Media or partnership</option><option>Other</option>
+      </select></label>
+      <label>Your name (optional)<input id="cName" autocomplete="name"></label>
+      <label>Your email, so we can reply (optional)<input id="cEmail" type="email" autocomplete="email"></label>
+      <label>Message<textarea id="cMsg" rows="5" required></textarea></label>
+      <label class="hp" aria-hidden="true">Leave this empty<input id="cHp" tabindex="-1" autocomplete="off"></label>
+      <button class="btn primary" type="submit">Send message</button>
+      <p id="cOut" class="out" aria-live="polite"></p>
+      <p class="fine">We only use your details to reply. We never share or sell them.</p>
+    </form>
+  </div>
+</section>
+
+<footer class="foot band">
+  <p class="soc-foot"><b>Follow us:</b> <a class="btn fb-btn" data-social="facebook" target="_blank" rel="noopener" href="#" hidden><svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><path fill="currentColor" d="M13.5 22v-8h2.7l.4-3.2h-3.1V8.8c0-.9.3-1.6 1.6-1.6h1.7V4.4c-.3 0-1.3-.1-2.5-.1-2.4 0-4.1 1.5-4.1 4.2v2.3H7.5V14h2.7v8z"/></svg>Facebook</a> <a class="btn li-btn" data-social="linkedin" target="_blank" rel="noopener" href="#" hidden><svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><path fill="currentColor" d="M4.98 3.5a2.5 2.5 0 1 1 0 5 2.5 2.5 0 0 1 0-5zM3 9h4v12H3zm7 0h3.8v1.7h.1c.5-1 1.8-2 3.8-2 4 0 4.8 2.6 4.8 6V21h-4v-5.6c0-1.3 0-3-1.9-3s-2.2 1.5-2.2 3V21h-4z"/></svg>LinkedIn</a> <a class="btn ig-btn" data-social="instagram" target="_blank" rel="noopener" href="#" hidden><svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><path fill="currentColor" d="M12 7.2a4.8 4.8 0 1 0 0 9.6 4.8 4.8 0 0 0 0-9.6zm0 7.9a3.1 3.1 0 1 1 0-6.2 3.1 3.1 0 0 1 0 6.2zM17.1 5.8a1.1 1.1 0 1 0 0 2.2 1.1 1.1 0 0 0 0-2.2zM12 2.2c-2.7 0-3 0-4 .1-1 0-1.8.2-2.4.5-.7.3-1.2.6-1.8 1.2-.6.6-.9 1.1-1.2 1.8-.3.6-.5 1.4-.5 2.4-.1 1-.1 1.3-.1 4s0 3 .1 4c0 1 .2 1.8.5 2.4.3.7.6 1.2 1.2 1.8.6.6 1.1.9 1.8 1.2.6.3 1.4.5 2.4.5 1 .1 1.3.1 4 .1s3 0 4-.1c1 0 1.8-.2 2.4-.5.7-.3 1.2-.6 1.8-1.2.6-.6.9-1.1 1.2-1.8.3-.6.5-1.4.5-2.4.1-1 .1-1.3.1-4s0-3-.1-4c0-1-.2-1.8-.5-2.4-.3-.7-.6-1.2-1.2-1.8-.6-.6-1.1-.9-1.8-1.2-.6-.3-1.4-.5-2.4-.5-1-.1-1.3-.1-4-.1zm0 1.8c2.6 0 2.9 0 4 .1.9 0 1.5.2 1.8.3.5.2.8.4 1.1.7.3.3.6.7.7 1.1.1.3.3.9.3 1.8.1 1 .1 1.3.1 4s0 2.9-.1 4c0 .9-.2 1.5-.3 1.8-.2.5-.4.8-.7 1.1-.3.3-.7.6-1.1.7-.3.1-.9.3-1.8.3-1 .1-1.3.1-4 .1s-2.9 0-4-.1c-.9 0-1.5-.2-1.8-.3-.5-.2-.8-.4-1.1-.7-.3-.3-.6-.7-.7-1.1-.1-.3-.3-.9-.3-1.8-.1-1-.1-1.3-.1-4s0-2.9.1-4c0-.9.2-1.5.3-1.8.2-.5.4-.8.7-1.1.3-.3.7-.6 1.1-.7.3-.1.9-.3 1.8-.3 1-.1 1.3-.1 4-.1z"/></svg>Instagram</a> <span data-social-soon="instagram" class="fine">Instagram coming soon</span></p>
+  <p><b>Hamilton Dog Parks</b> is a volunteer-run community guide, not an official City of Hamilton website. <a href="#about">Contact us</a>. Details were last checked <span id="lastChecked"></span>. Always confirm with the City or the business before you go.</p>
+  <p>Sources: City of Hamilton (hamilton.ca) and Open Hamilton ward boundaries, Hamilton/Burlington SPCA (hbspca.com), Hamilton Animal Services. Map and address search © OpenStreetMap contributors (Nominatim).</p>
+</footer>
+
+<!-- Chat helper (free, runs in the browser, no AI service) -->
+<button id="chatOpen" class="chat-fab" aria-expanded="false" aria-controls="chat">
+  <svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true"><path d="M4 4h16v11H8l-4 4z" fill="currentColor"/></svg>
+  <span>Ask</span>
+</button>
+<div id="chat" class="chat" role="dialog" aria-label="Ask a question" hidden>
+  <div class="chat-head"><b>Ask Hamilton Dog Parks</b><button id="chatClose" aria-label="Close">×</button></div>
+  <div id="chatLog" class="chat-log" aria-live="polite"></div>
+  <div class="chat-sugg" id="chatSugg"></div>
+  <form id="chatForm" class="chat-form"><input id="chatIn" placeholder="e.g. fenced park in ward 13" autocomplete="off" aria-label="Your question"><button class="btn primary">Send</button></form>
+</div>
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/leaflet/1.9.4/leaflet.min.js"></script>
+<script src="data.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
